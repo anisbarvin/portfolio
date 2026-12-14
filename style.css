@@ -1,4 +1,9 @@
+
 /* Basic page styling */
+* {
+    box-sizing: border-box;
+}
+
 body {
     font-family: Arial, sans-serif;
     background-color: #f4f6f8;
@@ -12,6 +17,7 @@ header {
     color: white;
     text-align: center;
     padding: 30px;
+    border-bottom: 4px solid #ffcc66;
 }
 
 header h1 {
@@ -29,6 +35,12 @@ nav a {
     color: white;
     text-decoration: none;
     margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffcc66;
+    text-decoration: underline;
 }
 
 /* Main content sections */
@@ -36,20 +48,24 @@ section {
     background-color: white;
     margin: 20px;
     padding: 25px;
+    border: 1px solid #dddddd;
     border-radius: 8px;
 }
 
+/* Section headings */
 section h2 {
     color: #243b55;
     border-bottom: 2px solid #243b55;
     padding-bottom: 8px;
 }
 
+/* Introduction section */
 .intro {
     text-align: center;
     background-color: #e3edf7;
 }
 
+/* Skills list */
 li {
     margin: 10px;
 }
@@ -59,10 +75,20 @@ a {
     color: #1769aa;
 }
 
+/* Contact links */
+#contact a {
+    text-decoration: none;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
 /* Footer */
 footer {
     background-color: #141e30;
     color: white;
     text-align: center;
     padding: 15px;
+    border-top: 4px solid #ffcc66;
 }
